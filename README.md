@@ -24,7 +24,7 @@ Buka `http://localhost:3000` untuk memulai dengan tampilan 3D. Tombol Versi sede
 
 - `src/content/portfolio.ts`: profil, pendidikan, organisasi, pencapaian, skill, pengalaman DayOff, dan empat proyek dari resume.
 - `src/content/zones.ts`: label, warna, dan posisi kelima zona.
-- `public/cv-aqila-wisam.docx`: file resume asli untuk tombol Unduh CV.
+- `public/cv-aqila-wisam.pdf`: PDF CV terbaru untuk tombol Unduh CV.
 - `public/images/wisam-foto.jpg`: foto pemilik untuk logo, profil, dan ikon situs.
 - `src/components/portfolio/portfolio.css`: tampilan desktop, ponsel, dan versi sederhana.
 - `src/components/portfolio/World.tsx`: pulau, bangunan, karakter, animasi, pencahayaan, dan kamera.

@@ -440,8 +440,8 @@ export function PortfolioExplorer({
           className="dock-cv"
           href={personal.resume}
           download={personal.resumeFileName}
-          aria-label="Unduh CV (DOCX)"
-          title="Unduh CV dalam format DOCX"
+          aria-label="Unduh CV (PDF)"
+          title="Unduh CV terbaru dalam format PDF"
         >
           <Download size={20} aria-hidden="true" />
           <span>Unduh CV</span>
