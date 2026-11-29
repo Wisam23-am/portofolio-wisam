@@ -7,8 +7,8 @@ export const personal = {
   github: "https://github.com/Wisam23-am",
   linkedin: "https://www.linkedin.com/in/aqila-wisam-860100337/",
   website: "https://portofolio-wisam.vercel.app",
-  resume: "/cv-aqila-wisam.docx",
-  resumeFileName: "Aqila Wisam Madani Ma'murri-resume.docx",
+  resume: "/cv-aqila-wisam.pdf",
+  resumeFileName: "CV_Aqila Wisam Madani Ma'murri.pdf",
   photo: "/images/wisam-foto.jpg",
   bio: "Mahasiswa D4 Teknik Informatika di Politeknik Elektronika Negeri Surabaya. Saya membangun aplikasi web dan mobile dengan Flutter, React, Next.js, dan ASP.NET, serta mengeksplorasi penerapan AI untuk solusi yang bermanfaat bagi pengguna.",
 };
@@ -31,6 +31,11 @@ export const education = [
 ];
 
 export const organisations = [
+  {
+    title: "RnD Mobile Development",
+    subtitle: "Core Team GDGoC Politeknik Elektronika Negeri Surabaya",
+    period: "November 2026 — sekarang",
+  },
   {
     title: "Koordinator Seksi Bidang 4",
     subtitle: "OSIS SMA Negeri 1 Paciran",

@@ -61,8 +61,8 @@ export function ZoneContent({ id }: { id: ZoneId }) {
             className="primary-button"
             href={personal.resume}
             download={personal.resumeFileName}
-            aria-label="Unduh CV (DOCX)"
-            title="Unduh CV dalam format DOCX"
+            aria-label="Unduh CV (PDF)"
+            title="Unduh CV terbaru dalam format PDF"
           >
             <Download size={16} aria-hidden="true" />
             Unduh CV
